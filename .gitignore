@@ -1,0 +1,54 @@
+# dependencies / build output
+node_modules/
+dist/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# environment & secrets — never commit
+.env
+.env.*
+!.env.example
+
+# local PostgreSQL data directory (embedded dev database)
+backend/.pgdata/
+backend/.pgdata-test/
+
+# database backups
+backups/
+
+# logs / OS / editor
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local tooling / assistant settings
+.claude/
+.aider*
+.cursor/
+
+# test evidence and ad-hoc outputs
+backend/test/_evidence/
+tool-results/
+scratchpad/
+
+# credentials, certs, keys
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+*.jks
+*.keystore
+secrets/
+credentials/
+
+# database dumps
+*.sql.gz
+*.dump
+*.bak
